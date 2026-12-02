@@ -1,0 +1,4 @@
+CMF BOARD TRAINER 2.0 WEB
+Publicación: extrae el ZIP. Sube index.html, manifest.webmanifest, sw.js y ambos iconos a la raíz de un sitio estático HTTPS (por ejemplo GitHub Pages). Abre la URL publicada. En GitHub Pages: crea un repositorio, sube los archivos, Settings > Pages > Deploy from a branch > main / root.
+Instalación: iPad/iPhone Safari > Compartir > Añadir a pantalla de inicio; Android Chrome > menú > Instalar aplicación; Windows Chrome/Edge > instalar aplicación. Abre en línea una vez para preparar el modo offline.
+Importa el respaldo JSON de la versión anterior desde Respaldo. Los datos quedan en el dispositivo y origen web; no hay sincronización, cuentas ni servidor. El banco conserva 175 preguntas y referencias temáticas no verificadas por página. El simulador de 600 preguntas requiere ampliar el banco. El panel de edición es local, no un administrador autenticado. No introducir datos identificables de pacientes.
